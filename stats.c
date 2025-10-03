@@ -9,13 +9,15 @@
  *
  *****************************************************************************/
 /**
- * @file <Add File Name> 
- * @brief <Add Brief Description Here >
+ * @file stats.c
+ * @brief Implementation file for analysis and sorting an array
  *
- * <Add Extended Description Here>
+ * this file has a couple of functions that can analyze an array of unsigned char
+ * data items and report analytics on the maximum, minimum, mean, and median of the data set,
+ * also reorder the data set from large to small.
  *
- * @author <Add FirsName LastName>
- * @date <Add date >
+ * @author Walid Belkacem
+ * @date October 3, 2025
  *
  */
 
@@ -41,3 +43,46 @@ void main() {
 }
 
 /* Add other Implementation File Code Here */
+
+
+void print_array(unsigned char *array, unsigned int length) {
+
+
+}
+
+void print_statistics(unsigned char *array, unsigned int length) {
+
+}
+
+
+
+unsigned char find_median(unsigned char *array, unsigned int length) {
+
+
+}
+
+
+unsigned char find_mean(unsigned char *array, unsigned int length) {
+
+}
+
+unsigned char find_maximum(unsigned char *array, unsigned int length) {
+	
+	
+}
+
+unsigned char find_minimum(unsigned char *array, unsigned int length) {
+
+
+}
+
+void sort_array(unsigned char *array, unsigned int length) {
+	
+}
+
+
+
+
+
+
+
